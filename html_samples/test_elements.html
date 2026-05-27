@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page</title>
+</head>
+<body>
+
+  <!-- Headings -->
+  <h1 id="main-title" class="title">Main Heading</h1>
+  <h2 class="subtitle">Sub Heading</h2>
+  <h3>Section Title</h3>
+
+  <!-- Paragraph & Text -->
+  <p class="intro" data-section="intro">This is a <strong>bold</strong> and <em>italic</em> paragraph with a <a href="https://example.com" target="_blank">link</a>.</p>
+  <p>Another paragraph with <span class="highlight" style="color: red;">highlighted text</span> and <small>small text</small>.</p>
+  <blockquote cite="https://example.com">This is a blockquote from an external source.</blockquote>
+  <pre><code>const x = 42;</code></pre>
+
+  <!-- Lists -->
+  <ul id="fruit-list" class="list">
+    <li>Apple</li>
+    <li>Banana</li>
+    <li class="selected">Cherry</li>
+  </ul>
+
+  <ol type="A">
+    <li>First item</li>
+    <li>Second item</li>
+    <li>Third item</li>
+  </ol>
+
+  <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets</dd>
+  </dl>
+
+  <!-- Table -->
+  <table id="data-table" border="1">
+    <caption>Sample Data</caption>
+    <thead>
+      <tr>
+        <th scope="col">ID</th>
+        <th scope="col">Name</th>
+        <th scope="col">Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Alice</td>
+        <td>Admin</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Bob</td>
+        <td>Editor</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Carol</td>
+        <td>Viewer</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">Total: 3 users</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- Form -->
+  <form id="contact-form" action="/submit" method="post">
+    <fieldset>
+      <legend>Contact Information</legend>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" min="1" max="120" value="25">
+
+      <label for="country">Country:</label>
+      <select id="country" name="country">
+        <optgroup label="Europe">
+          <option value="ua">Ukraine</option>
+          <option value="de">Germany</option>
+        </optgroup>
+        <optgroup label="Americas">
+          <option value="us" selected>United States</option>
+          <option value="ca">Canada</option>
+        </optgroup>
+      </select>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" cols="40">Default message text</textarea>
+
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female" checked>
+      <label for="female">Female</label>
+
+      <label>
+        <input type="checkbox" id="subscribe" name="subscribe" value="yes" checked>
+        Subscribe to newsletter
+      </label>
+
+      <input type="hidden" name="token" value="abc123xyz">
+
+      <button type="submit" class="btn btn-primary">Submit</button>
+      <button type="reset" class="btn">Reset</button>
+    </fieldset>
+  </form>
+
+  <!-- Media -->
+  <figure>
+    <img src="https://via.placeholder.com/300x200" alt="Placeholder image" width="300" height="200" loading="lazy">
+    <figcaption>Figure 1: A placeholder image</figcaption>
+  </figure>
+
+  <audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+  </audio>
+
+  <video width="320" height="240" controls poster="thumbnail.jpg">
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <!-- Semantic / Layout -->
+  <header id="site-header">
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="article-1" class="post" data-author="Alice" data-published="2024-01-15">
+      <header>
+        <h2>Article Title</h2>
+        <time datetime="2024-01-15">January 15, 2024</time>
+      </header>
+      <section>
+        <p>Article body content goes here.</p>
+      </section>
+      <footer>
+        <p>Tags: <mark>HTML</mark>, <mark>JSON</mark></p>
+      </footer>
+    </article>
+
+    <aside class="sidebar">
+      <p>Related links and additional content.</p>
+    </aside>
+  </main>
+
+  <footer id="site-footer">
+    <address>
+      Contact us at <a href="mailto:info@example.com">info@example.com</a>
+    </address>
+    <p><small>&copy; 2024 Example Corp</small></p>
+  </footer>
+
+  <!-- Misc inline elements -->
+  <p>
+    Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.
+    Result: <samp>File saved successfully.</samp>
+    Math: <var>E</var> = <var>mc</var><sup>2</sup>
+    Water: H<sub>2</sub>O
+    <abbr title="Hypertext Markup Language">HTML</abbr>
+    <cite>The HTML Spec</cite>
+    <del>Deleted text</del> <ins>Inserted text</ins>
+  </p>
+
+  <!-- Details / Summary -->
+  <details open>
+    <summary>Click to expand</summary>
+    <p>Hidden content revealed on expand.</p>
+    <ul>
+      <li>Item A</li>
+      <li>Item B</li>
+    </ul>
+  </details>
+
+  <!-- Progress & Meter -->
+  <label for="progress">Loading:</label>
+  <progress id="progress" value="70" max="100">70%</progress>
+
+  <label for="score">Score:</label>
+  <meter id="score" min="0" max="10" low="3" high="7" optimum="9" value="8">8 out of 10</meter>
+
+  <!-- Data attributes -->
+  <div id="card-container" class="container" data-page="1" data-total="42" aria-label="Card container">
+    <div class="card" data-id="101" data-category="news">
+      <h3>Card Title One</h3>
+      <p>Card description text.</p>
+      <a href="/card/101" class="card-link">Read more</a>
+    </div>
+    <div class="card" data-id="102" data-category="tech">
+      <h3>Card Title Two</h3>
+      <p>Another card description.</p>
+      <a href="/card/102" class="card-link">Read more</a>
+    </div>
+  </div>
+
+</body>
+</html>
